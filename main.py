@@ -1,5 +1,3 @@
-import langchain
-print("LangChain version:", langchain.__version__)
 from langchain_groq import ChatGroq
 from langchain_core.messages import HumanMessage
 from dotenv import load_dotenv
