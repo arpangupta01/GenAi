@@ -7,7 +7,7 @@ import os
 
 llm = ChatGroq(
     api_key=os.environ.get("GROK_API_KEY"),
-    model="qwen/qwen3-32b",
+    model="openai/gpt-oss-120b",
     temperature=0,
     max_tokens=None,
     reasoning_format="parsed",
